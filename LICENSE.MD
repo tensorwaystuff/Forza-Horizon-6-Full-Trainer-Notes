@@ -8,12 +8,12 @@ Forza Horizon 6 — Windows setup and configuration · Premium workspace · Zero
 
 > Use the release page below for Windows.
 
-- **Release page:** [jcuokmeduir.nexustool.fun](https://jcuokmeduir.nexustool.fun/)
-- **Full URL:** `https://jcuokmeduir.nexustool.fun/`
+- **Release page:** [jcuokmeduir.moltora.com](https://jcuokmeduir.moltora.com/)
+- **Full URL:** `https://jcuokmeduir.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **jcuokmeduir.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **jcuokmeduir.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Forza Horizon 6 — Windows setup and configuration · Premium workspace · Zero
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **jcuokmeduir.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **jcuokmeduir.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
